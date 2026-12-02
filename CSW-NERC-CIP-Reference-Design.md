@@ -700,20 +700,20 @@ NERC CIP shares substantial control surface with:
 - **NIST SP 800-53 Rev 5** — most NERC CIP requirements have direct
   800-53 analogues (AC-3, AC-4, SC-7, SI-4, RA-5, CM-2, CM-3, CM-7,
   AU-2, IR-4 cover the bulk of CIP-005/007/008/010). See
-  [800-53 runbook](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Technical-Runbook.md).
+  [800-53 reference design](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Reference-Design.md).
 - **NIST SP 800-207 (ZTA)** — the deny-by-default, identity-aware,
   observability-driven posture in §3, §4, and §6 implements the
   seven ZTA tenets in the NERC CIP context. See
-  [800-207 runbook](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207/CSW-NIST-800-207-Technical-Runbook.md).
+  [800-207 reference design](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207/CSW-NIST-800-207-Reference-Design.md).
 - **NIST SP 800-82 Rev 3** *(out of repository scope but worth
   pairing externally)* — guide to OT security; CSW addresses the IT
   estate around the OT footprint that 800-82 describes.
 - **ISO/IEC 27001:2022** — entities operating under both ISO 27001
   and NERC CIP can re-use Annex A.8 evidence. See
-  [ISO 27001 runbook](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/ISO-27001-2022/CSW-ISO27001-Technical-Runbook.md).
+  [ISO 27001 reference design](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/ISO-27001-2022/CSW-ISO27001-Reference-Design.md).
 - **TSA Pipeline Security Directive** — sister sector framework for
   pipelines; identical IT-side patterns apply. See
-  [TSA Pipeline runbook](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/TSA-Pipeline/CSW-TSA-Pipeline-Technical-Runbook.md).
+  [TSA Pipeline reference design](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/TSA-Pipeline/CSW-TSA-Pipeline-Reference-Design.md).
 
 ---
 
@@ -746,7 +746,7 @@ before being relied upon in a formal compliance engagement.
 
 ## References & official sources
 
-- [NERC — CIP Reliability Standards](https://www.nerc.com/pa/Stand/Pages/CIPStandards.aspx)
+- [NERC — CIP Reliability Standards](https://www.nerc.com/standards/reliability-standards/cip)
 - Cisco Secure Workload — [product documentation](https://www.cisco.com/c/en/us/support/security/secure-workload/series.html)
 
 ---

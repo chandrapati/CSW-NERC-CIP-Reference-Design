@@ -118,13 +118,13 @@ The snapshot above is the summary. The **[Compliance Report](CSW-NERC-CIP-Compli
 
 Authoritative source(s) for **NERC CIP (Bulk Electric System)**. Always validate control references, clause numbers, and versions against the current official text before customer use.
 
-- [NERC — CIP Reliability Standards](https://www.nerc.com/pa/Stand/Pages/CIPStandards.aspx)
+- [NERC — CIP Reliability Standards](https://www.nerc.com/standards/reliability-standards/cip)
 - Cisco Secure Workload — [product documentation](https://www.cisco.com/c/en/us/support/security/secure-workload/series.html)
 
 ---
 
 ## Disclaimer
 
-This repository is for informational and planning purposes. It is **not** legal, regulatory, audit, or certification advice, and it is **not** a NERC CIP (Bulk Electric System) attestation. Validate all control references against the current official NERC CIP (Bulk Electric System) text ([official source](https://www.nerc.com/pa/Stand/Pages/CIPStandards.aspx)), your environment, and your qualified assessor. Replace any bracketed fields before customer delivery.
+This repository is for informational and planning purposes. It is **not** legal, regulatory, audit, or certification advice, and it is **not** a NERC CIP (Bulk Electric System) attestation. Validate all control references against the current official NERC CIP (Bulk Electric System) text ([official source](https://www.nerc.com/standards/reliability-standards/cip)), your environment, and your qualified assessor. Replace any bracketed fields before customer delivery.
 
 *Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Mapping](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
